@@ -1,0 +1,3 @@
+# Instala as deps da API a partir da pasta backend:
+#   pip install -r backend/requirements.txt
+-r backend/requirements.txt
